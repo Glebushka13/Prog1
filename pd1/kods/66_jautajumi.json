@@ -1,0 +1,52 @@
+﻿[
+  {
+    "teksts": "Kura ir Latvijas galvaspilsēta?",
+    "varianti": [ "Liepāja", "Rīga", "Daugavpils" ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Cik ir 7 * 8?",
+    "varianti": [ "54", "56", "64" ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Kura planēta ir vistuvāk Saulei?",
+    "varianti": [ "Marss", "Venēra", "Merkurs" ],
+    "pareizais": 2
+  },
+  {
+    "teksts": "Kurā valstī atrodas Eifeļa tornis?",
+    "varianti": [ "Itālijā", "Francijā", "Vācijā" ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Cik dienu ir garajā gadā?",
+    "varianti": [ "365", "366", "364" ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Kāds ir ūdens ķīmiskais apzīmējums?",
+    "varianti": [ "CO2", "O2", "H2O" ],
+    "pareizais": 2
+  },
+  {
+    "teksts": "Kurš dzīvnieks ir lielākais pasaulē?",
+    "varianti": [ "Āfrikas zilonis", "Zilais valis", "Žirafe" ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Cik spēlētāju vienā futbola komandā ir laukumā?",
+    "varianti": [ "10", "11", "12" ],
+    "pareizais": 1
+  },
+  {
+    "teksts": "Kurš izgudroja telefonu?",
+    "varianti": [ "Aleksandrs Bells", "Īzaks Ņūtons", "Alberts Einšteins" ],
+    "pareizais": 0
+  },
+  {
+    "teksts": "Kura ir lielākā okeāna daļa?",
+    "varianti": [ "Atlantijas okeāns", "Indijas okeāns", "Klusais okeāns" ],
+    "pareizais": 2
+  }
+]
